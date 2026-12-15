@@ -19,7 +19,7 @@ if ($d['ram_yuzde'] >= 90 || $d['disk_yuzde'] >= 90) {
 Öneriler:
 - Hizmet başına en çok dakikada bir okuyun; API'nin dakikalık istek sınırı vardır.
 - `hazir_degil` kurulum sürüyor demektir; `vm_hatasi` geçicidir, biraz sonra yeniden deneyin.
-- WHMCS Modülü 1.3 aynı bilgiyi müşteri alanında ve yönetim hizmet sekmesinde kendiliğinden gösterir.
+- WHMCS Modülü (1.3 ve üstü) aynı bilgiyi müşteri alanında ve yönetim hizmet sekmesinde kendiliğinden gösterir.
 
 ## 2. Dış izleme araçları
 Bayi Paneli > **Webhook & Olaylar** > Uptime izleme > "CSV indir" aktif hizmetlerinizin izleme hedeflerini verir:

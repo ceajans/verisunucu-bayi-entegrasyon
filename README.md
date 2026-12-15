@@ -29,10 +29,10 @@ Developed and maintained by [CEAjans](https://cea.net.tr). MIT licensed.
 
 | Paket | Sürüm | Ne için |
 |---|---|---|
-| [**WHMCS Modülü**](https://github.com/ceajans/verisunucu-bayi-whmcs) | 1.3 | WHMCS'inizde Verisunucu ürünlerini satın; ödeme gelince hizmet otomatik açılır, müşteri alanında canlı sunucu durumu |
-| [**WiseCP Modülü**](https://github.com/ceajans/verisunucu-bayi-wisecp) | 0.9.0 | WiseCP 3.x ve 5.0'da sunucu ürünlerini satın |
-| [**PHP SDK**](https://github.com/ceajans/verisunucu-bayi-php) | 0.9.1 | Kendi siteniz, paneliniz ya da Discord/Telegram botunuz için bağımlılıksız istemci |
-| [**Laravel Paketi**](https://github.com/ceajans/verisunucu-bayi-laravel) | 0.9.1 | Servis sağlayıcı, facade, test komutu ve webhook ara katmanı |
+| [**WHMCS Modülü**](https://github.com/ceajans/verisunucu-bayi-whmcs) | 1.4.0 | WHMCS'inizde Verisunucu ürünlerini satın; ödeme gelince hizmet otomatik açılır, müşteri alanında canlı sunucu durumu |
+| [**WiseCP Modülü**](https://github.com/ceajans/verisunucu-bayi-wisecp) | 0.9.1 | WiseCP 3.x ve 5.0'da sunucu ürünlerini satın |
+| [**PHP SDK**](https://github.com/ceajans/verisunucu-bayi-php) | 0.9.2 | Kendi siteniz, paneliniz ya da Discord/Telegram botunuz için bağımlılıksız istemci |
+| [**Laravel Paketi**](https://github.com/ceajans/verisunucu-bayi-laravel) | 0.9.2 | Servis sağlayıcı, facade, test komutu ve webhook ara katmanı |
 | [**Bayi API'si**](docs/API.md) | — | Her dilden kullanılabilen JSON API (12 eylem) |
 | [**Webhook & Olaylar**](docs/WEBHOOK.md) | — | 8 olay türü, HMAC-SHA256 imza, otomatik yeniden deneme |
 | [**Uptime izleme**](docs/UPTIME.md) | — | DiyoVM canlı durum + Uptime Kuma / UptimeRobot için hedef listesi |
@@ -113,10 +113,10 @@ Kit beş ayrı depodan oluşur; ihtiyacınız olanı kurun:
 | Depo | Ne için | Sürüm |
 |---|---|---|
 | [verisunucu-bayi-entegrasyon](https://github.com/ceajans/verisunucu-bayi-entegrasyon) | Başlangıç noktası: API belgeleri, webhook, uptime izleme | — |
-| [verisunucu-bayi-whmcs](https://github.com/ceajans/verisunucu-bayi-whmcs) | WHMCS sunucu modülü | 1.3 |
-| [verisunucu-bayi-wisecp](https://github.com/ceajans/verisunucu-bayi-wisecp) | WiseCP 3.x / 5.0 sunucu modülü | 0.9.0 |
-| [verisunucu-bayi-php](https://github.com/ceajans/verisunucu-bayi-php) | Bağımlılıksız PHP SDK | 0.9.1 |
-| [verisunucu-bayi-laravel](https://github.com/ceajans/verisunucu-bayi-laravel) | Laravel 8–12 paketi | 0.9.1 |
+| [verisunucu-bayi-whmcs](https://github.com/ceajans/verisunucu-bayi-whmcs) | WHMCS sunucu modülü | 1.4.0 |
+| [verisunucu-bayi-wisecp](https://github.com/ceajans/verisunucu-bayi-wisecp) | WiseCP 3.x / 5.0 sunucu modülü | 0.9.1 |
+| [verisunucu-bayi-php](https://github.com/ceajans/verisunucu-bayi-php) | Bağımlılıksız PHP SDK | 0.9.2 |
+| [verisunucu-bayi-laravel](https://github.com/ceajans/verisunucu-bayi-laravel) | Laravel 8–12 paketi | 0.9.2 |
 
 ## Verisunucu.net hakkında
 

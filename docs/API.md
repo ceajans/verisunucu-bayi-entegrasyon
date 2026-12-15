@@ -73,18 +73,21 @@ Bakiyeden ödenen sipariş. Bakiye yetmezse sipariş oluşmaz (HTTP 402).
 | `hostname` | isteğe bağlı | Sunucu ana makine adı |
 | `secenekler` | isteğe bağlı | JSON: `{"45":211,"46":2}`; açılır/radyo için seçim id, evet/hayır 0/1, adet için sayı |
 | `istek_no` | önerilir | Kendi sipariş numaranız (en çok 64 karakter: harf, rakam, `. _ : -`). Aynı numarayla gelen ikinci istek yeni sipariş açmaz, ilkini `"tekrar":true` ile döner. |
+| `musteri_ad`, `musteri_iletisim` | isteğe bağlı | Yazılırsa hizmete girişsiz bir müşteri sayfası açılır; yanıtta `musteri_sayfasi` bağlantısı döner |
+| `sifre_goster` | isteğe bağlı | Müşteri sayfasında şifre görünsün mü: `1` (varsayılan) ya da `0` |
 
 ```json
 {"ok":true,"siparis_id":9001,"fatura_id":15002,"hizmet_id":4321,"tutar":460,"kurulum":"otomatik",
- "mesaj":"Sipariş #9001 oluşturuldu ve bakiyeden ödendi. Kurulum otomatik başlar."}
+ "kurulum_durumu":"onay_bekliyor","mesaj":"Sipariş #9001 oluşturuldu ve bakiyeden ödendi. Siparişiniz onaya gönderildi; onaylanınca hizmet otomatik kurulur ve erişim bilgileri e-posta ile gelir."}
 ```
+`kurulum_durumu`: `onay_bekliyor`, `kuruluyor`, `kuruldu`, `gecikti` (ekibimiz ilgilenir), `elle_kurulum` (fiziksel sunucu), `reddedildi` (tutar bakiyenize iade edilir), `iptal`, `odeme`, `bekliyor`.
 
 ### `hizmetler` · `hizmet`
 `hizmetler`: bekleyen, aktif ve askıdaki hizmetler (en yeni 500). `hizmet`: tek hizmet (`hizmet_id` zorunlu).
 ```json
 {"ok":true,"hizmet":{"id":4321,"pid":12,"urun":"VDS 4 GB","alan_adi":"musteri.com","ip":"203.0.113.10","ek_ipler":[],
  "kullanici":"root","durum":"Active","aski_nedeni":"","dongu":"Monthly","sonraki_odeme":"2027-01-11","tutar":460,
- "modul":"diyovm","hat":["vds"],"panel_adresi":null,"kurulum":"otomatik"}}
+ "modul":"diyovm","hat":["vds"],"panel_adresi":null,"kurulum":"otomatik","kurulum_durumu":"kuruldu"}}
 ```
 `durum`: `Pending`, `Active`, `Suspended`, `Terminated`, `Cancelled`. `panel_adresi` oyun ve lifetime hizmetlerinde yönetim paneli adresidir.
 
